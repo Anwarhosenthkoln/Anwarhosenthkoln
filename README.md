@@ -1,5 +1,3 @@
-<!-- Save this as README.md in a public repository named exactly: Anwarhosenthkoln -->
-
 <h1 align="center">Hi, I'm Anwar Hosen 👋</h1>
 <h3 align="center">Automation & IT Engineer (M.Eng. student, TH Köln) · Power Systems · Industrial Data Science</h3>
 
@@ -7,7 +5,7 @@
   <a href="https://www.linkedin.com/in/anwar-hosen-892b01228/"><img src="https://img.shields.io/badge/LinkedIn-Anwar%20Hosen-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:anwarhosenswpu@gmail.com"><img src="https://img.shields.io/badge/Email-anwarhosenswpu%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Location-Gummersbach%2C%20Germany-555?style=flat&logo=googlemaps&logoColor=white" alt="Location">
-  <img src="https://img.shields.io/badge/Open%20to-Werkstudent%20%7C%20Master's%20Thesis-2EA043?style=flat" alt="Open to">
+  <img src="https://img.shields.io/badge/Open%20to-Werkstudent-2EA043?style=flat" alt="Open to">
 </p>
 
 ---
@@ -17,11 +15,12 @@
 I'm an electrical engineer turning **industrial and energy data into working software**. I build Python pipelines that read field data (Modbus energy meters, SCADA time series), learn from it with machine learning, and present it in clear dashboards.
 
 - 🎓 **M.Eng. Automation and IT** at TH Köln, Campus Gummersbach (3rd semester)
-- 🎓 **M.Sc. Control Science & Engineering** and **B.Sc. Electrical Engineering & Automation** at Southwest Petroleum University, China
+- 📚 **51 ECTS completed, average 2.2**, with 1.0 in IT Security, Numerical Methods and Optimization
+- 🎓 **Master's studies in Control Science & Engineering** and **B.Eng. Electrical Engineering & Automation** at Southwest Petroleum University, China
 - 🏆 **2× 2nd place** in TH Köln engineering challenges in 2026 (NILM Lab Challenge, SPOTSeven Optimization Challenge)
 - 📈 Team day-ahead forecast of German grid load **19% more accurate than the official ENTSO-E forecast**
 - 🔭 Currently working on power-quality monitoring for the Gummersbach campus (EN 50160) and energy optimization for wastewater treatment plants
-- 💼 **Open to:** Werkstudent positions (from Dec 2026) and a master's thesis (from April 2027) in automation, energy systems or industrial data science, in NRW or remote
+- 💼 **Open to:** Werkstudent positions (available now, up to 20 h/week) in automation, energy systems or industrial data science, in NRW or remote
 
 ---
 
@@ -39,7 +38,7 @@ I'm an electrical engineer turning **industrial and energy data into working sof
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat&logo=openai&logoColor=white)
+![Plotly Dash](https://img.shields.io/badge/Plotly%20Dash-3F4F75?style=flat&logo=plotly&logoColor=white)
 
 **Automation & energy**<br>
 ![Modbus](https://img.shields.io/badge/Modbus%20TCP%2FRTU-4B5563?style=flat)
@@ -59,12 +58,11 @@ I'm an electrical engineer turning **industrial and energy data into working sof
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[VR Medical Training Evaluator](https://github.com/Anwarhosenthkoln/vr-training-evaluator)** | Scores emergency-care VR training sessions against the ABCDE protocol and shows the results in an instructor dashboard. Built with University Hospital Cologne. | Python · LLMs · JS dashboard |
-| **[NILM: Real-Time Load Identification](https://github.com/Anwarhosenthkoln/nilm-realtime-load-identification)** | Identifies which appliances are running from a single energy meter's Modbus data, with a live dashboard. 🥈 2nd of 7 teams. | Python · Modbus · scikit-learn |
-| **[Day-Ahead Grid Load Forecasting](https://github.com/Anwarhosenthkoln/grid-load-forecasting-de)** | 24-hour forecast of German grid load (DE-LU). MAE 1,747 MW vs. ENTSO-E's 2,161 MW over 41 live days. | Python · time series · ML |
-| **[Robot Arm Optimization](https://github.com/Anwarhosenthkoln/robot-arm-constrained-optimization)** | Optimizes a 10-link robot arm through maze-like hard constraints. 🥈 2nd place, SPOTSeven Challenge. | Python · optimization |
-
-➡️ More in my [repositories](https://github.com/Anwarhosenthkoln?tab=repositories) · Certificates in [certificates](https://github.com/Anwarhosenthkoln/certificates)
+| **Campus Power Quality Monitoring** (team of 4) | Reads five Janitza UMG 800 meters every second and checks each week against EN 50160. **My part:** coordination, data acquisition, dashboard redesign. | Python · Modbus TCP · DuckDB · Plotly Dash |
+| **[VR Medical Training Evaluator](https://github.com/Anwarhosenthkoln/vr-medical-training-evaluator)** (team of 3) | Scores VR emergency training against the ABCDE scheme with rules reviewed by a physician. **My part:** web dashboard, report view, PDF export. | Python · JavaScript · HTML/CSS |
+| **[Wastewater Plant State Detection](https://github.com/Mayank07-Git/WWTP-State-Detection)** (team project) | Finds operating states in 14 months of 1-minute plant data to support energy-saving aeration. **My part:** high-load analysis of rain events. | Python · SOM · PCA/t-SNE · OPC UA |
+| **NILM: Real-Time Load Identification** (team of 3) | Identifies running devices from one energy meter's Modbus data, with a live dashboard. 🥈 2nd of 7 teams. | Python · Modbus · scikit-learn |
+| **Day-Ahead Grid Load Forecasting** (team of 5) | German grid load, 41 live days: MAE 1,747 MW vs. ENTSO-E's 2,161 MW. | Python · time series · ML |
 
 ---
 
@@ -79,7 +77,7 @@ I'm an electrical engineer turning **industrial and energy data into working sof
 
 ### 🌐 Languages
 
-English (B2, IELTS 6.0) · German (A2, in progress) · Bengali (native) · Chinese
+English (B2, IELTS 6.0, speaking 7.5) · German (A2, in progress) · Bengali (native) · Chinese
 
 ---
 
