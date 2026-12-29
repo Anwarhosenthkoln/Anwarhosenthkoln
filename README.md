@@ -2,6 +2,7 @@
 <h3 align="center">Automation & IT Engineer (M.Eng. student, TH Köln) · Power Systems · Industrial Data Science</h3>
 
 <p align="center">
+  <a href="https://anwarhosenthkoln.github.io"><img src="https://img.shields.io/badge/Portfolio-Projects%20you%20can%20try-DBE442?style=flat&labelColor=11171E" alt="Portfolio website"></a>
   <a href="https://www.linkedin.com/in/anwar-hosen-892b01228/"><img src="https://img.shields.io/badge/LinkedIn-Anwar%20Hosen-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:anwarhosenswpu@gmail.com"><img src="https://img.shields.io/badge/Email-anwarhosenswpu%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Location-Gummersbach%2C%20Germany-555?style=flat&logo=googlemaps&logoColor=white" alt="Location">
